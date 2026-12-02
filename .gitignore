@@ -1,0 +1,14 @@
+# Gradle / Android build output
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+captures/
+
+# APKs / bundles
+*.apk
+*.aab
+
+# OS junk
+.DS_Store

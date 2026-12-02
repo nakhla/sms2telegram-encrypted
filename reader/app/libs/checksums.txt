@@ -1,0 +1,4 @@
+249f325cde35ba778ef019258a40b2ecd2cfbd67d45e534902281c4dfba0f1a4  core/src/main/jniLibs/arm64-v8a/libtdjni.so
+6551a4935f888b8b80adee5e995884765f7047cd32afc64a8c98e540cffcedb6  core/src/main/jniLibs/armeabi-v7a/libtdjni.so
+40738f25f9da60125c1b9add0abb55558f02798c5ca291ecacdd5b0cc140f6e0  core/src/main/jniLibs/x86_64/libtdjni.so
+0aa3c3482608cdc02ed8a9883e4c0832e12e1dcbf52b2dcb448edf826b5699d1  core/src/main/jniLibs/x86/libtdjni.so
