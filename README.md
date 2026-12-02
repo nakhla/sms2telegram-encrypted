@@ -121,6 +121,23 @@ Open your bot, press **START**.
 
 1. Build/open `reader/` in Android Studio, install it.
 2. Enter the **same** Bot Token, Chat ID, and **the same passphrase**. Save.
+3. To list your forwarded SMS *inside* the Reader (the Telegram login
+   feature), you need a Telegram **api_id** and **api_hash** — free, from
+   Telegram itself:
+   1. Go to [my.telegram.org](https://my.telegram.org) and sign in with
+      your phone number (Telegram sends you a login code).
+   2. Click **API development tools**.
+   3. Fill in the form — App title: e.g. `SMS2Telegram Reader`,
+      Short name: e.g. `sms2telegram`, Platform: **Android** — and
+      click **Create application**.
+   4. The page now shows your **api_id** (a number) and **api_hash**
+      (a long string). Copy both.
+   5. In the Reader: menu (⋮) → **Settings** → **Telegram login** —
+      enter the api_id, api_hash, and your phone number, tap
+      **Connect to Telegram**, then type the login code Telegram sends
+      you (and your 2FA password, if you have one).
+   6. Keep the api_id / api_hash private, like a password — never post
+      them in public or commit them to a repo.
 
 ### 4. Reading your forwarded SMS
 
